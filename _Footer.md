@@ -1,0 +1,1 @@
+![Tækniskólinn](https://github.com/Kristjan-O-Ragnarsson/rob2b3u/blob/master/skyrsla/img/tskoli.jpg)
